@@ -1,0 +1,11 @@
+# After Effects Scripts
+*.aep
+*.aepx
+*.aet
+*.aegraph
+*.jsx.bin
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
